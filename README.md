@@ -1,7 +1,7 @@
 # Photodetector & Sync Board
 
 A small analog front-end that turns laser pulses into a clean timing edge and an energy reading.
-Designed in KiCad 9 as a companion to my
+Designed in KiCad 9 as a companion to:
 [STM32 laser timing simulator](https://github.com/Deivokas/stm32-laser-timing-simulator).
 
 ![3D view](docs/pcb_3d.png)
