@@ -6,6 +6,8 @@ Designed in KiCad 9 as a companion to my
 
 ![3D view](docs/pcb_3d.png)
 
+[Schematic (PDF)](docs/pd_sync.pdf)
+
 ## Signal chain
 
 | Block | Parts | Function |
