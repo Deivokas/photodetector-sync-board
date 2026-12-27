@@ -45,6 +45,3 @@ Ground pins are interleaved with the signals to keep return paths short.
 - `hardware/pd_sync/gerbers/`: fabrication files (Gerber + Excellon drill)
 - `docs/`: schematic PDF and 3D render
 
-## Status
-
-Designed and verified in KiCad; not yet fabricated.
